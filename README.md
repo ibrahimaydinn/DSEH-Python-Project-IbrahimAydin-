@@ -4,8 +4,9 @@ Karpowership Fleet Dashboard monitors a fleet of powerships (floating power plan
 how much energy they produce, how much fuel they burn, how efficient they are, and
 when and why they stop. It can be explored in a web app or in a notebook.
 
-![Streamlit app](https://img.shields.io/badge/built%20with-Streamlit-ff4b4b)
-![Python](https://img.shields.io/badge/python-3.11%2B-blue)
+Built with:
+Python 3.11
+Streamlit
 
 ## What the app does
 
