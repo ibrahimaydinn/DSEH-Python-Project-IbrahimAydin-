@@ -77,57 +77,6 @@ python -m karpowership.simulation
 
 Exact versions are listed in [`requirements.txt`](requirements.txt).
 
-## Setup
-
-1. Clone the repository and enter the folder:
-
-   ```bash
-   git clone https://github.com/ibrahimaydinn/DSEH-Python-Project-IbrahimAydin-.git
-   cd DSEH-Python-Project-IbrahimAydin-
-   ```
-
-2. Create a virtual environment and install the dependencies (Python 3.11 or newer):
-
-   ```bash
-   python -m venv .venv
-   source .venv/bin/activate        # on Windows: .venv\Scripts\activate
-   pip install -r requirements.txt
-   ```
-
-## Run
-
-Start the web app:
-
-```bash
-streamlit run app.py
-```
-
-The browser opens at <http://localhost:8501>. Use the sidebar to move between pages.
-
-The package can also be used without Streamlit, like any library:
-
-```python
-from karpowership.calculations import add_daily_metrics, summarize
-from karpowership.data import load_records, one_row_per_day
-
-daily = add_daily_metrics(one_row_per_day(load_records()))
-print(summarize(daily))
-```
-
-Run the tests with `pytest`.
-
-### The walkthrough notebook
-
-[`notebooks/karpowership_walkthrough.ipynb`](notebooks/karpowership_walkthrough.ipynb)
-uses the `karpowership` package step by step: it loads and cleans the real records,
-generates the full dataset, calculates the metrics, reshapes the data by month,
-draws the charts, finds the downtime and alerts, runs the statistics and sums up the
-conclusions. Start Jupyter from the project folder and open it:
-
-```bash
-jupyter lab
-```
-
 ## Project structure
 
 ```
